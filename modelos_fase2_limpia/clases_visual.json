@@ -1,0 +1,18 @@
+{
+  "clases": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "clases_es": [
+    "cartón",
+    "vidrio",
+    "metal",
+    "papel",
+    "plástico",
+    "residuo general"
+  ]
+}
